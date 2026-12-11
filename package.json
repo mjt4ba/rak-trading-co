@@ -1,0 +1,9 @@
+{
+  "name": "rak-trading-co",
+  "version": "1.0.0",
+  "description": "RAK Trading Co. – gypsum, false ceiling materials, power tools and hardware store, Jubilee Hills, Hyderabad",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2" }
+}
